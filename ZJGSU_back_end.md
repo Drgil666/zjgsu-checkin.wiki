@@ -15,7 +15,5 @@
 * 实现了管理员导出签到列表的功能代码，并通过postman测试完成
 
 ![](https://github.com/Drgil666/zjgsu-checkin/blob/develop/image1.jpeg)
-
 ![](https://github.com/Drgil666/zjgsu-checkin/blob/develop/image2.jpeg)
-
 ![](https://github.com/Drgil666/zjgsu-checkin/blob/develop/image3.jpeg)
