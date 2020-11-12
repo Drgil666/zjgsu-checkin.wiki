@@ -1,10 +1,20 @@
 # 第三次迭代实现的前端功能列表
-* 杨恩泽：开发教师端创建签到、获取发起签到列表的界面与功能实现
-* 实现教师创建签到、修改签到具体数据
-* 实现学生参加签到、查看签到记录
-* 实现对签到的查找
-* **实现将Base64字符串和图片的相互转换**
-* 获取微信好友的排行榜列表（因需求变动而暂缓）
-* **实现拍照**
-* 实现人脸识别
-* 实现教师导出班级签到情况的表格
+杨恩泽：
+* 开发教师端创建签到、获取发起签到列表的界面与功能实现
+* 点击对应签到可显示对应签到场次的相关信息，点击“+”按钮可以跳转至创建签到界面
+
+![](https://github.com/Drgil666/zjgsu-checkin/blob/develop/image4.png)
+
+* 教师填写签到的各项参数后点击创建签到按钮即可完成创建
+
+![](https://github.com/Drgil666/zjgsu-checkin/blob/develop/image1.png)
+![](https://github.com/Drgil666/zjgsu-checkin/blob/develop/image2.png)
+
+朱友康：
+* 开发学生端获取参与签到的功能，开发了学生与教师界面返回选择界面按钮
+* 学生界面显示教师创建的相关签到，点击对应签到跳转进入相应界面，可显示对应签到场次的相关信息
+
+![](https://github.com/Drgil666/zjgsu-checkin/blob/develop/image6.png)![](https://github.com/Drgil666/zjgsu-checkin/blob/develop/image7.png)
+
+
+
