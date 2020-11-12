@@ -2,9 +2,9 @@
 
 **第七小组：**
 
-后端代码仓库网址：https://github.com/Drgil666/checkin-back-end
+[后端代码仓库地址](https://github.com/Drgil666/checkin-back-end)
 
-前端代码仓库网址：https://github.com/Drgil666/zjgsu-checkin
+[前端代码仓库网址](https://github.com/Drgil666/zjgsu-checkin)
 
 第三次迭代成果物展示在右边哦！👉
 
